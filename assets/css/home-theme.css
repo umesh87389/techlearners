@@ -1,13 +1,58 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
 
 /* ==========================================================================
-   TechLearners — Precision Tech Theme (v3.0)
-   Deep obsidian-carbon slate, electric cyan & signal emerald accents.
+   TechLearners — Precision Tech Light Theme (v4.0)
+   Bright slate surfaces, deep-cyan & emerald accents. Dark palette kept under [data-theme="dark"].
    Fonts: Space Grotesk (headings) + Inter (body) + JetBrains Mono (code/meta)
    Load LAST across all pages.
    ========================================================================== */
 
+/* Fonts always; palette is light by default (dark/skeuo opt out below). */
 :root {
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) {
+  color-scheme: light;
+  --bg: #f3f6fa;
+  --bg-deep: #e9eff6;
+  --surface: #ffffff;
+  --surface-2: #edf2f7;
+  --ink: #0e1c2e;
+  --text: #0e1c2e;
+  --muted: #52677e;
+  --subtle: #7b8da1;
+  --navy: #e8eff6;
+  --cyan: #0891b2;
+  --sky: #0284c7;
+  --emerald: #059669;
+  --amber: #d97706;
+  --danger: #dc2626;
+  --accent: #0891b2;
+  --accent2: #059669;
+  --accent3: #0284c7;
+  --accent-soft: rgba(8, 145, 178, 0.10);
+  --emerald-soft: rgba(5, 150, 105, 0.10);
+  --line: rgba(14, 28, 46, 0.12);
+  --line-strong: rgba(14, 28, 46, 0.24);
+  --border: rgba(14, 28, 46, 0.12);
+  --card: #ffffff;
+  --glass: rgba(255, 255, 255, 0.85);
+  --body-bg: #f3f6fa;
+  --header-bg: rgba(255, 255, 255, 0.88);
+  --nav-bg: rgba(255, 255, 255, 0.97);
+  --input-bg: #ffffff;
+  --shadow: 0 12px 32px rgba(14, 45, 80, 0.10);
+  --shadow-sm: 0 4px 16px rgba(14, 45, 80, 0.07);
+  --logo-bg: linear-gradient(135deg, #22d3ee, #0ea5e9);
+  --logo-text: #041016;
+  --logo-halo: rgba(8, 145, 178, 0.25);
+  --icon-color: #0e1c2e;
+}
+
+[data-theme="dark"] {
   color-scheme: dark;
   --bg: #070b10;
   --bg-deep: #05080c;
@@ -43,38 +88,6 @@
   --logo-text: #041016;
   --logo-halo: rgba(34, 211, 238, 0.28);
   --icon-color: #eef3f8;
-  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
-  --sans: "Inter", system-ui, -apple-system, sans-serif;
-  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-}
-
-[data-theme="dark"],
-[data-theme="light"] {
-  color-scheme: dark;
-  --bg: #070b10;
-  --bg-deep: #05080c;
-  --surface: #0e151d;
-  --surface-2: #141e29;
-  --ink: #eef3f8;
-  --text: #eef3f8;
-  --muted: #8fa0b5;
-  --navy: #0a1017;
-  --accent: #22d3ee;
-  --accent2: #34d399;
-  --accent3: #38bdf8;
-  --accent-soft: rgba(34, 211, 238, 0.11);
-  --line: rgba(148, 163, 184, 0.14);
-  --border: rgba(148, 163, 184, 0.14);
-  --card: rgba(14, 21, 29, 0.86);
-  --glass: rgba(14, 21, 29, 0.72);
-  --body-bg: #070b10;
-  --header-bg: rgba(10, 15, 22, 0.82);
-  --nav-bg: rgba(10, 15, 22, 0.97);
-  --input-bg: #0a1017;
-  --shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
-  --logo-bg: linear-gradient(135deg, #22d3ee, #0ea5e9);
-  --logo-text: #041016;
-  --icon-color: #eef3f8;
 }
 
 /* ---------- base ---------- */
@@ -105,7 +118,7 @@ body::before {
     radial-gradient(760px 520px at 10% -6%, rgba(34, 211, 238, 0.10), transparent 68%),
     radial-gradient(640px 540px at 94% 24%, rgba(52, 211, 153, 0.07), transparent 66%),
     radial-gradient(600px 480px at 42% 108%, rgba(14, 165, 233, 0.07), transparent 70%),
-    #070b10 !important;
+    var(--body-bg) !important;
   opacity: 1 !important;
   transform: none !important;
 }
@@ -1348,3 +1361,26 @@ header.site .btn {
     display: none !important;
   }
 }
+
+/* ---------- light-theme overrides for hardcoded dark surfaces (default/light only) ---------- */
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .hero-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .form-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .login-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .quiz-box,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .exam-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .mcq-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .announcement-panel,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .class-module,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .practice-question,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .chapter-toc.card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .login-light-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .colourful-login-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .detail-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .note-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .paper-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .exam-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .form-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .quiz-box,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .detail-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .question-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .mcq-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .list-item,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .admin-list-item,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .list-box,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .admin-filter-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .admin-list,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .dashboard .card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .dashboard .stat,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .dashboard-hero,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .blueprint-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .instructions-box,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .announcement-panel,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .class-module,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .practice-question,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .note-card,:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .paper-card { background: linear-gradient(180deg, #ffffff, #f8fafc) !important; box-shadow: 0 10px 26px rgba(14, 45, 80, 0.08) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .dashboard .sidebar, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .sidebar { background: #ffffff !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .dashboard-hero, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .stat, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .progress-card, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .quick-links, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .portal-stats span { background: linear-gradient(180deg, #ffffff, #f8fafc) !important; box-shadow: 0 10px 26px rgba(14, 45, 80, 0.08) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .site-header { background: rgba(255, 255, 255, 0.92) !important; box-shadow: 0 8px 28px rgba(14, 45, 80, 0.08) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .site-header .nav { background: rgba(255, 255, 255, 0.97) !important; box-shadow: 0 24px 50px rgba(14, 45, 80, 0.16) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .nav-dd-menu, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .nav-dropdown { background: #ffffff !important; box-shadow: 0 18px 42px rgba(14, 45, 80, 0.14) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .btn.secondary:hover, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .btn.small.secondary:hover, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) a.btn.secondary:hover, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) button.btn.secondary:hover, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) a.btn.small.secondary:hover, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) button.btn.small.secondary:hover { background: #e2e8f0 !important; border-color: rgba(14, 28, 46, 0.24) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .login-google-button:hover { background: #e2e8f0 !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .learning-search, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .search { background: #ffffff !important; box-shadow: inset 0 2px 6px rgba(14, 45, 80, 0.05), 0 10px 24px rgba(14, 45, 80, 0.08) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) input, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) textarea, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) select { background: #ffffff !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) nav.top { background: rgba(255, 255, 255, 0.92) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) header.site { background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .login-light-field input { background: #ffffff !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .quick-links a:hover { background: #e2e8f0 !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .notice { background: #ffffff !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .advertisement-card { background: #ffffff !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .consent-banner { background: rgba(255, 255, 255, 0.97) !important; box-shadow: 0 18px 42px rgba(14, 45, 80, 0.16) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .rich-text-toolbar-floating { background: rgba(255, 255, 255, 0.97) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .mcq-options li { background: #ffffff !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .mcq-answer-key { background: #ffffff !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .mcq-answer-key li { background: var(--surface-2) !important; }

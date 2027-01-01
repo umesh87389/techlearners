@@ -5,6 +5,17 @@
     savedTheme = localStorage.getItem('tl_theme');
   } catch (e) {}
   if (savedTheme && !VALID_THEMES.includes(savedTheme)) savedTheme = null;
+  // One-time migration (v4 light theme): previous builds forced dark regardless
+  // of the stored choice, so reset everyone to light once; the toggle still works after.
+  let migrated = null;
+  try { migrated = localStorage.getItem('tl_theme_light_migrated_v1'); } catch (e) {}
+  if (!migrated) {
+    savedTheme = 'light';
+    try {
+      localStorage.setItem('tl_theme', 'light');
+      localStorage.setItem('tl_theme_light_migrated_v1', '1');
+    } catch (e) {}
+  }
   const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
   const activeTheme = savedTheme || (systemDark ? 'dark' : 'light');
   document.documentElement.setAttribute('data-theme', activeTheme);
