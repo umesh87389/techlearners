@@ -1,18 +1,5 @@
-// Skeuomorphism CSS is lazy-loaded only when that theme is active (mobile/perf:
-// ~23KB that never applies under light/dark). Resolved relative to main.js itself.
-function ensureSkeuoCss() {
-  if (document.getElementById('skeuoThemeCss')) return;
-  const link = document.createElement('link');
-  link.id = 'skeuoThemeCss';
-  link.rel = 'stylesheet';
-  const scriptEl = document.querySelector('script[src*="assets/js/main.js"]') || document.currentScript;
-  const base = scriptEl && scriptEl.src ? scriptEl.src : location.href;
-  link.href = new URL('../css/skeuomorphism.css?v=skeuo-1', base).href;
-  document.head.appendChild(link);
-}
-
 (function initTheme() {
-  const VALID_THEMES = ['light', 'dark', 'skeuo'];
+  const VALID_THEMES = ['light', 'dark'];
   let savedTheme = null;
   try {
     savedTheme = localStorage.getItem('tl_theme');
@@ -32,16 +19,14 @@ function ensureSkeuoCss() {
   const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
   const activeTheme = savedTheme || (systemDark ? 'dark' : 'light');
   document.documentElement.setAttribute('data-theme', activeTheme);
-  if (activeTheme === 'skeuo') ensureSkeuoCss();
 })();
 
-// Public theme API: TechLearnersTheme.set('skeuo'|'dark'|'light'), .cycle(), .get()
+// Public theme API: TechLearnersTheme.set('dark'|'light'), .cycle(), .get()
 window.TechLearnersTheme = {
-  valid: ['light', 'dark', 'skeuo'],
+  valid: ['light', 'dark'],
   get() { return document.documentElement.getAttribute('data-theme') || 'light'; },
   set(theme) {
     if (!this.valid.includes(theme)) return;
-    if (theme === 'skeuo') ensureSkeuoCss();
     document.documentElement.setAttribute('data-theme', theme);
     try { localStorage.setItem('tl_theme', theme); } catch (e) {}
     document.dispatchEvent(new CustomEvent('tl:themechange', { detail: { theme } }));
@@ -721,7 +706,7 @@ function setupThemeToggle(nav) {
   toggleBtn.className = 'theme-toggle-btn';
   toggleBtn.type = 'button';
   toggleBtn.setAttribute('aria-label', 'Toggle theme');
-  toggleBtn.title = 'Switch theme: Light → Dark → Skeuo';
+  toggleBtn.title = 'Switch theme: Light / Dark';
   toggleBtn.innerHTML = `
     <span class="theme-toggle-label-text">Dark Mode</span>
     <svg class="theme-toggle-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -736,13 +721,10 @@ function setupThemeToggle(nav) {
     const textNode = toggleBtn.querySelector('.theme-toggle-label-text');
     const icon = toggleBtn.querySelector('.theme-toggle-icon');
     if (textNode) {
-      textNode.textContent = current === 'light' ? 'Dark Mode' : current === 'dark' ? 'Skeuo Mode' : 'Light Mode';
+      textNode.textContent = current === 'light' ? 'Dark Mode' : 'Light Mode';
     }
-    toggleBtn.setAttribute('aria-label', current === 'skeuo' ? 'Switch to light theme (current: skeuomorphism)' : current === 'dark' ? 'Switch to skeuomorphism theme (current: dark)' : 'Switch to dark theme (current: light)');
-    toggleBtn.classList.toggle('skeuo-active', current === 'skeuo');
-    const skeuoPath = toggleBtn.querySelector('.skeuo-path');
-    if (skeuoPath) skeuoPath.style.display = current === 'skeuo' ? 'block' : 'none';
-    if (icon) icon.style.transform = current === 'skeuo' ? 'rotate(-8deg) scale(1.1)' : '';
+    toggleBtn.setAttribute('aria-label', current === 'dark' ? 'Switch to light theme (current: dark)' : 'Switch to dark theme (current: light)');
+    if (icon) icon.style.transform = '';
   };
 
   updateLabel();
@@ -750,7 +732,7 @@ function setupThemeToggle(nav) {
   toggleBtn.addEventListener('click', () => {
     if (window.TechLearnersTheme) window.TechLearnersTheme.cycle();
     else {
-      const order = ['light', 'dark', 'skeuo'];
+      const order = ['light', 'dark'];
       const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
       const nextTheme = order[(order.indexOf(currentTheme) + 1) % order.length] || 'light';
       document.documentElement.setAttribute('data-theme', nextTheme);

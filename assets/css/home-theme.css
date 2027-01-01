@@ -1388,3 +1388,17 @@ header.site .btn {
 :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .mcq-options li { background: #ffffff !important; }
 :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .mcq-answer-key { background: #ffffff !important; }
 :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .mcq-answer-key li { background: var(--surface-2) !important; }
+
+/* ---------- v5 simple modern refresh: logo, type, pill controls, soft cards ---------- */
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .brand { font-family: var(--display) !important; font-weight: 700 !important; letter-spacing: -0.03em !important; font-size: 1.27rem !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .brand-mark { width: 44px !important; height: 44px !important; border-radius: 13px !important; display: block !important; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .brand-accent { background: linear-gradient(90deg, #0891b2, #2563eb); -webkit-background-clip: text; background-clip: text; color: transparent !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .login-light-brand-icon { width: 44px !important; height: 44px !important; border-radius: 13px !important; display: block !important; background: none !important; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.28) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .login-light-brand-name { font-family: var(--display) !important; font-weight: 700 !important; letter-spacing: -0.02em !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) h1, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) h2, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) h3 { font-family: var(--display) !important; letter-spacing: -0.02em !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .site-header { backdrop-filter: blur(16px) saturate(1.5) !important; -webkit-backdrop-filter: blur(16px) saturate(1.5) !important; border-bottom: 1px solid var(--line) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .nav a { border-radius: 999px !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .btn { border-radius: 999px !important; font-weight: 600 !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .card, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .exam-card, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .hero-card, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .note-card, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .paper-card, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .class-module, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .detail-card, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .quiz-box, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .form-card, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .login-card { border-radius: 18px !important; border-color: rgba(14, 28, 46, 0.09) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .tag { border-radius: 999px !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .footer { border-top: 1px solid var(--line) !important; background: rgba(255, 255, 255, 0.65) !important; }

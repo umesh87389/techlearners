@@ -6,8 +6,8 @@
 <title>TechLearners | CBSE Class 9-12 AI, IT &amp; Computer Science</title>
 <meta name="description" content="Free chapter notes, MCQs, practice quizzes, and board papers for CBSE Class 9 to 12 Artificial Intelligence, Information Technology, and Computer Science.">
 <link rel="canonical" href="https://www.techlearners.in/">
-<link rel="icon" type="image/svg+xml" href="favicon.svg?v=tech-1">
-<link rel="apple-touch-icon" href="favicon.svg?v=tech-1">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=logo-2">
+<link rel="apple-touch-icon" href="favicon.svg?v=logo-2">
 <meta name="theme-color" content="#f3f6fa">
 <meta property="og:title" content="TechLearners | CBSE Class 9-12 AI, IT &amp; Computer Science">
 <meta property="og:description" content="Chapter notes, MCQs, practice quizzes and board papers organised by class for CBSE Class 9-12.">
@@ -61,7 +61,7 @@
   }
   .topbar {
     display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    height: 62px; padding: 0 12px 0 20px; border-radius: 14px;
+    height: 62px; padding: 0 12px 0 20px; border-radius: 18px;
     background: rgba(255, 255, 255, 0.92);
     border: 1px solid var(--line);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 12px 32px rgba(14, 45, 80, 0.10);
@@ -79,7 +79,8 @@
     color: #041016; font: 700 15px var(--mono); font-style: normal;
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 6px 18px rgba(34, 211, 238, 0.25);
   }
-  .logo span.accent { color: var(--cyan); }
+  .logo img.logo-mark { width: 40px; height: 40px; border-radius: 12px; display: block; box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28); }
+  .logo span.accent { background: linear-gradient(90deg, #0891b2, #2563eb); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .topbar nav { display: flex; align-items: center; gap: 2px; }
   .topbar nav a {
     padding: 7px 13px; border-radius: 9px;
@@ -143,7 +144,7 @@
   /* command search */
   .search-bar {
     display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 14px;
-    max-width: 560px; border-radius: 12px;
+    max-width: 560px; border-radius: 999px;
     background: #ffffff; border: 1px solid var(--line-strong);
     box-shadow: inset 0 2px 6px rgba(14, 45, 80, 0.08), 0 14px 36px rgba(0, 0, 0, 0.42);
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
@@ -295,7 +296,7 @@
   .cls {
     --a: #22d3ee;
     position: relative; display: flex; flex-direction: column; gap: 10px;
-    min-height: 290px; padding: 26px 24px; border-radius: 16px;
+    min-height: 290px; padding: 26px 24px; border-radius: 20px;
     background: linear-gradient(180deg, #ffffff, #fbfdff);
     border: 1px solid var(--line);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 10px 28px rgba(14, 45, 80, 0.08);
@@ -353,7 +354,7 @@
   .bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
   .res-card {
     --a: #22d3ee;
-    position: relative; grid-column: span 2; padding: 26px; border-radius: 16px;
+    position: relative; grid-column: span 2; padding: 26px; border-radius: 20px;
     background: linear-gradient(180deg, #ffffff, #fbfdff);
     border: 1px solid var(--line);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 10px 28px rgba(14, 45, 80, 0.08);
@@ -460,7 +461,7 @@
 
 <header class="top-header">
   <div class="topbar">
-    <a class="logo" href="index.html"><i>T</i><span>Tech<span class="accent">Learners</span></span></a>
+    <a class="logo" href="index.html"><img class="logo-mark" src="assets/images/logo-mark.svg" alt="" width="40" height="40"><span>Tech<span class="accent">Learners</span></span></a>
     <nav id="homeNav" aria-label="Primary navigation">
       <a href="#classes">Classes</a>
       <a href="pages/notes/index.html">Notes</a>

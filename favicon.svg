@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="tl-cyan" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#0ea5e9"/>
+    <linearGradient id="tl-fav-g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06b6d4"/>
+      <stop offset="0.55" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#4f46e5"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#070b10" stroke="url(#tl-cyan)" stroke-width="3"/>
-  <rect x="8" y="8" width="48" height="48" rx="10" fill="url(#tl-cyan)"/>
-  <text x="32" y="44" font-family="JetBrains Mono, ui-monospace, Menlo, monospace" font-size="34" font-weight="700" text-anchor="middle" fill="#041016">T</text>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#tl-fav-g)"/>
+  <path d="M15 14h34v9H37v26H27V23H15z" fill="#ffffff"/>
+  <circle cx="11.5" cy="18.5" r="3.6" fill="#ffffff"/>
+  <circle cx="52.5" cy="18.5" r="3.6" fill="#ffffff"/>
 </svg>
