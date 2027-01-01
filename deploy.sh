@@ -1,15 +1,29 @@
 #!/bin/bash
-# Deploy ~/techlearners to github.com/umesh87389/techlearners + enable Pages hint
-set -e
+# Deploy ~/Documents/techlearners to github.com/umesh87389/techlearners (GitHub Pages).
+# Blood first: sitetools tests/check/lint + broken-link/sitemap check must pass.
+# Refuses a dirty tree unless ALLOW_DIRTY=1 (then commits everything with $1 as message).
+set -euo pipefail
 cd "$(dirname "$0")"
-git init 2>/dev/null || true
-git branch -M main 2>/dev/null || true
-git add .
-git commit -m "Class 10 IT Part A detailed notes - GitHub Pages site" 2>/dev/null || echo "nothing new to commit"
-if ! git remote | grep -q origin; then
-  git remote add origin https://github.com/umesh87389/techlearners.git
+
+export PATH="$HOME/.blood/bin:$PATH"
+command -v blood >/dev/null 2>&1 || { echo "blood not found on PATH (expected \$HOME/.blood/bin/blood)" >&2; exit 1; }
+
+echo "== Blood: test / check / lint =="
+(cd blood-tools && blood test && blood check && blood lint && blood build -o /tmp/techlearners-sitetools)
+
+echo "== Blood: site link + sitemap check =="
+/tmp/techlearners-sitetools check .
+
+if [ -n "$(git status --porcelain)" ]; then
+  if [ "${ALLOW_DIRTY:-0}" != "1" ]; then
+    echo "Working tree is dirty; commit first, or run ALLOW_DIRTY=1 ./deploy.sh \"message\"." >&2
+    git status --short >&2
+    exit 1
+  fi
+  git add -A
+  git commit -m "${1:-Update site}"
 fi
-echo "--- Pushing to umesh87389/techlearners (login with PAT when asked) ---"
-git push -u origin main
-echo "Done. Then: GitHub repo Settings -> Pages -> Deploy from branch -> main/root"
-echo "Site: https://umesh87389.github.io/techlearners/"
+
+git pull --ff-only origin main
+git push origin main
+echo "Done. Site: https://www.techlearners.in/ (GitHub Pages deploys main/root)."

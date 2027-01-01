@@ -1,3 +1,6 @@
 *.pyc
 *.db
 .env
+# Blood tooling build artifacts
+/sitetools-bin
+blood-tools/.blood/

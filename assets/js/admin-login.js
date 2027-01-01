@@ -32,7 +32,7 @@ TechLearnersContent.requireAdmin().then(isAdmin => {
 
 function getAdminLoginErrorMessage(error) {
   if (error?.code === 'auth/unauthorized-domain' || /unauthorized.?domain/i.test(error?.message || '')) {
-    return 'Firebase has not authorized this admin domain yet. Add admin.techlearners.in in Firebase Authentication > Settings > Authorized domains, then try again.';
+    return 'Firebase has not authorized this domain yet. Add www.techlearners.in in Firebase Authentication > Settings > Authorized domains, then try again.';
   }
   if (error?.code === 'auth/operation-not-allowed') {
     return 'This Firebase sign-in method is disabled. Enable Email/Password or Google in Firebase Authentication > Sign-in method.';

@@ -6,9 +6,9 @@
   const path = location.pathname;
 
   if (host === ADMIN_HOST && !path.startsWith(ADMIN_PATH_PREFIX)) {
-    location.replace(`https://${ADMIN_HOST}${ADMIN_LOGIN_PATH}`);
+    // GitHub Pages serves one custom domain (www); admin.* is only a registrar
+    // forward, so always land on the www admin login (admin-host paths 404).
+    location.replace(`https://www.techlearners.in${ADMIN_LOGIN_PATH}`);
     return;
   }
-
-  // Keep direct public admin URLs usable until the admin subdomain DNS is live.
 })();

@@ -77,17 +77,35 @@
       (!query || `${r.teacherName || ''} ${r.contact || ''} ${r.activityName || ''}`.toLowerCase().includes(query))
     );
     if (!visible.length) { alert('No records match the current filters.'); return; }
-    const rows = visible.map((r) => ({
-      'Teacher Name': r.teacherName || 'Unknown',
-      'Contact': r.contact || '',
-      'Class': r.className || '',
-      'Section': (Array.isArray(r.sections) ? r.sections : (r.section ? [r.section] : [])).join(', '),
-      'Activity Name': r.activityName || '',
-      'Activity Date': r.activityDate || '',
-      'Submitted': formatDate(r.createdAt)
-    }));
+    const today = new Date().toISOString().slice(0, 10);
+    const rows = visible.map((r) => {
+      const conducted = Boolean(r.conducted) || (r.activityDate && String(r.activityDate) < today);
+      return {
+        'Teacher Name': r.teacherName || 'Unknown',
+        'Contact': r.contact || '',
+        'Class': r.className || '',
+        'Section': (Array.isArray(r.sections) ? r.sections : (r.section ? [r.section] : [])).join(', '),
+        'Activity Name': r.activityName || '',
+        'Activity Date': r.activityDate || '',
+        'Activity Status': conducted ? 'Already Conducted' : 'Scheduled / Upcoming',
+        'Submitted': formatDate(r.createdAt)
+      };
+    });
     const ws = XLSX.utils.json_to_sheet(rows);
-    ws['!cols'] = [{ wch: 22 }, { wch: 26 }, { wch: 8 }, { wch: 12 }, { wch: 28 }, { wch: 14 }, { wch: 20 }];
+    ws['!cols'] = [{ wch: 22 }, { wch: 26 }, { wch: 8 }, { wch: 12 }, { wch: 28 }, { wch: 14 }, { wch: 22 }, { wch: 20 }];
+    const statusCol = 6; // 0-based column index of 'Activity Status'
+    for (let i = 0; i < rows.length; i++) {
+      const rowNumber = i + 2; // header is row 1
+      const cellRef = XLSX.utils.encode_cell({ r: rowNumber - 1, c: statusCol });
+      const conducted = rows[i]['Activity Status'] === 'Already Conducted';
+      if (ws[cellRef]) {
+        ws[cellRef].s = {
+          fill: { patternType: 'solid', fgColor: { rgb: conducted ? 'C6EFCE' : 'FFEB9C' } },
+          font: { bold: true, color: { rgb: conducted ? '006100' : '9C6500' } },
+          alignment: { horizontal: 'center', vertical: 'center' }
+        };
+      }
+    }
     const wb = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(wb, ws, 'Activity Records');
     XLSX.writeFile(wb, `activity-records-${new Date().toISOString().slice(0, 10)}.xlsx`);

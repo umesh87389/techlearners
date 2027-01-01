@@ -1,0 +1,241 @@
+namespace sitetools
+
+/// True for refs that never name a file on this site.
+pub fn is_external_ref(r: str) -> bool {
+    r.starts_with("http://") || r.starts_with("https://") || r.starts_with("//") || r.starts_with("mailto:") || r.starts_with("tel:") || r.starts_with("data:") || r.starts_with("javascript:") || r.starts_with("#")
+}
+
+/// Drop any `?query` and `#fragment` from a ref.
+pub fn clean_ref(r: str) -> str {
+    let q = std.text.find_from(r, "?", 0) ?? r.len()
+    let h = std.text.find_from(r, "#", 0) ?? r.len()
+    let stop = if q < h { q } else { h }
+    r[0..stop].clone()
+}
+
+/// Every `href="..."` / `src="..."` value in document order.
+pub fn refs_in(text: str) -> Vec<str> {
+    let out = Vec.new()
+    loop (from: u64 = 0) {
+        if from >= text.len() {
+            break
+        } else {
+            let h = std.text.find_from(text, "href=\"", from) ?? text.len()
+            let s = std.text.find_from(text, "src=\"", from) ?? text.len()
+            let at = if h < s { h } else { s }
+            if at >= text.len() {
+                break
+            } else {
+                let start = if text[at..].starts_with("href=\"") { at + 6 } else { at + 5 }
+                let end = std.text.find_from(text, "\"", start) ?? text.len()
+                out.push(text[start..end].clone())
+                continue(end + 1)
+            }
+        }
+    }
+    out
+}
+
+/// Pages that must never appear in the sitemap: admin, auth, stubs, templates.
+pub fn sitemap_excluded(rel: str) -> bool {
+    rel.starts_with("pages/admin/") || rel == "404.html" || rel == "login.html" || rel == "dashboard.html" || rel == "activity-records.html" || rel.ends_with("detail.html")
+}
+
+/// Relative path of `path` under `root` (both as walked), owned.
+pub fn rel_to(root: str, path: str) -> str {
+    if root == "." {
+        if path.starts_with("./") { path[2..].clone() } else { path.clone() }
+    } else if path.starts_with(root) {
+        let cut = root.len() + 1
+        if cut <= path.len() { path[cut..].clone() } else { path.clone() }
+    } else {
+        path.clone()
+    }
+}
+
+/// All `.html` paths under `dir`, recursively (skips `.git`).
+pub fn collect_html(dir: str, mut out: Vec<str>) needs { std.sys.Fs } fails { std.sys.IoError } {
+    for e in std.sys.Fs.list(dir)? {
+        if e.name != ".git" {
+            let path = std.path.join(dir, e.name)
+            if e.kind == .Dir {
+                collect_html(path, mut out)?
+            } else if path.ends_with(".html") {
+                out.push(move path)
+            }
+        }
+    }
+}
+
+/// Directory part of `rel`, or "" for a root file.
+pub fn dir_of(rel: str) -> str {
+    std.path.parent(rel) ?? ""
+}
+
+pub fn target_exists(root: str, from_rel: str, clean: str) -> bool needs { std.sys.Fs } {
+    let joined = if dir_of(from_rel).is_empty() { clean.clone() } else { std.path.join(dir_of(from_rel), clean) }
+    let target = std.path.join(root, std.path.normalize(joined))
+    (std.sys.Fs.exists(target) ?? false) || (std.sys.Fs.exists("${target}.html") ?? false) || (std.sys.Fs.exists(std.path.join(target, "index.html")) ?? false)
+}
+
+pub fn public_pages(files: Vec<str>, root: str) -> Vec<str> {
+    let out = Vec.new()
+    for f in files {
+        let rel = rel_to(root, f)
+        if !sitemap_excluded(rel) {
+            out.push(move rel)
+        }
+    }
+    out
+}
+
+pub fn missing_from_sitemap(root: str, sitemap: str, files: Vec<str>) -> Vec<str> {
+    let missing = Vec.new()
+    for rel in public_pages(files, root) {
+        let present = if rel == "index.html" {
+            sitemap.contains("https://www.techlearners.in/</loc>") || sitemap.contains("https://www.techlearners.in/index.html")
+        } else {
+            sitemap.contains("https://www.techlearners.in/$rel")
+        }
+        if !present {
+            missing.push(rel.clone())
+        }
+    }
+    missing
+}
+
+/// `check <root>`: broken internal refs + sitemap gaps. Exit 1 if any.
+pub fn check_site(root: str) -> u8 needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, std.Malformed } {
+    let files = Vec.new()
+    collect_html(root, mut files)?
+    files.sort()
+    let checked: u64 = 0
+    let problems = Vec.new()
+    for f in files {
+        let rel = rel_to(root, f)
+        let text = std.sys.Fs.read_text(f)?
+        for r in refs_in(text) {
+            if !is_external_ref(r) {
+                let clean = clean_ref(r)
+                if !clean.is_empty() {
+                    checked += 1
+                    if !target_exists(root, rel, clean) {
+                        problems.push("BROKEN $rel -> $r\n")
+                    }
+                }
+            }
+        }
+    }
+    let sitemap_path = std.path.join(root, "sitemap.xml")
+    let sitemap = if std.sys.Fs.exists(sitemap_path) ?? false { std.sys.Fs.read_text(sitemap_path)? } else { "" }
+    let missing = missing_from_sitemap(root, sitemap, files)
+    for rel in missing {
+        problems.push("NOT-IN-SITEMAP $rel\n")
+    }
+    let report = "sitetools check: ${files.len()} html pages, $checked internal refs, ${problems.len()} problems\n"
+    for p in problems {
+        report.push(p)
+    }
+    std.sys.Stdio.write_out(report)?
+    if problems.is_empty() { 0 } else { 1 }
+}
+
+/// `sitemap-add <root>`: append any missing public pages to sitemap.xml.
+pub fn sitemap_add(root: str) -> u8 needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError, std.Malformed } {
+    let files = Vec.new()
+    collect_html(root, mut files)?
+    files.sort()
+    let sitemap_path = std.path.join(root, "sitemap.xml")
+    let sitemap = std.sys.Fs.read_text(sitemap_path)?
+    let missing = missing_from_sitemap(root, sitemap, files)
+    if missing.is_empty() {
+        std.sys.Stdio.write_out("sitetools sitemap-add: nothing missing\n")?
+        0
+    } else {
+        let entries = Vec.new()
+        for rel in missing {
+            entries.push("  <url>\n    <loc>https://www.techlearners.in/$rel</loc>\n    <changefreq>weekly</changefreq>\n    <priority>0.7</priority>\n  </url>\n")
+        }
+        let joined = std.text.join(entries, "")
+        let updated = sitemap.clone()
+        if sitemap.contains("</urlset>") {
+            let at = std.text.find_from(sitemap, "</urlset>", 0) ?? sitemap.len()
+            updated = sitemap[0..at].clone()
+            updated.push(joined)
+            updated.push("</urlset>\n")
+        } else {
+            updated.push(joined)
+        }
+        std.sys.write_text(sitemap_path, updated)?
+        std.sys.Stdio.write_out("sitetools sitemap-add: added ${joined.len()} bytes\n")?
+        0
+    }
+}
+
+pub fn main() -> u8 needs { std.sys.Env, std.sys.Fs, std.sys.Stdio } {
+    let args = std.os.args()
+    let cmd = args.get_cloned(0) ?? "check"
+    let root = args.get_cloned(1) ?? "."
+    try {
+        if cmd == "list" {
+            let report = ""
+            for e in std.sys.Fs.list(root)? {
+                report.push("${e.name} kind=${std.text.show(e.kind)} hidden=${e.hidden}\n")
+            }
+            std.sys.Stdio.write_out(report)?
+            0
+        } else if cmd == "sitemap-add" { sitemap_add(root)? } else { check_site(root)? }
+    } catch {
+        std.sys.IoError { .. } => 1,
+        std.Malformed { .. } => 1,
+    }
+}
+
+test "refs extracted in order" {
+    let refs = refs_in("<a href=\"x.html\">y</a><script src=\"a.js?v=1#z\"></script>")
+    assert refs.len() == 2
+    assert refs[0] == "x.html"
+    assert refs[1] == "a.js?v=1#z"
+}
+
+test "clean_ref strips query and fragment" {
+    assert clean_ref("a.html?x=1#top") == "a.html"
+    assert clean_ref("a.html#top") == "a.html"
+    assert clean_ref("#top") == ""
+    assert clean_ref("a.html") == "a.html"
+}
+
+test "external refs recognised" {
+    assert is_external_ref("https://example.com/x")
+    assert is_external_ref("//cdn.example.com/x.js")
+    assert is_external_ref("mailto:a@b.in")
+    assert is_external_ref("#classes")
+    assert !is_external_ref("pages/notes/index.html")
+    assert !is_external_ref("../css/style.css")
+}
+
+test "sitemap exclusions" {
+    assert sitemap_excluded("pages/admin/upload-notes.html")
+    assert sitemap_excluded("pages/notes/detail.html")
+    assert sitemap_excluded("login.html")
+    assert !sitemap_excluded("pages/notes/index.html")
+    assert !sitemap_excluded("index.html")
+}
+
+test "collect_html walks MemFs recursively" {
+    provide { std.sys.MemFs } {
+        std.sys.Fs.make_dir_all("a/b")?
+        std.sys.write_text("a/b/page.html", "x")?
+        std.sys.write_text("top.html", "y")?
+        std.sys.write_text("a/note.txt", "z")?
+        let out = Vec.new()
+        collect_html(".", mut out)?
+        assert out.len() == 2
+    }
+}
+
+test "rel_to strips root prefix" {
+    assert rel_to(".", "./pages/x.html") == "pages/x.html"
+    assert rel_to("site", "site/pages/x.html") == "pages/x.html"
+    assert rel_to(".", "index.html") == "index.html"
+}

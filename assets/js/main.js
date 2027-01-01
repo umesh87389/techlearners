@@ -231,7 +231,7 @@ window.TechLearnersAdminNav = {
   const adminHost = 'admin.techlearners.in';
   const adminPathPrefix = '/pages/admin/';
   if (location.hostname.toLowerCase() === adminHost && !location.pathname.startsWith(adminPathPrefix)) {
-    location.replace(`${location.protocol}//${adminHost}/pages/admin/admin-login.html`);
+    location.replace('https://www.techlearners.in/pages/admin/admin-login.html');
   }
 })();
 
