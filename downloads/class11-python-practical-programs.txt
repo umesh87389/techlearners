@@ -1,0 +1,7 @@
+Python Practical Programs (Class 11 CS 083)
+Lists: sum/average with running total; even/odd counters; linear search with found flag + break; max/min by initialising from first element; in-place reverse by swapping ends.
+Dictionary: word frequency with freq.get(w,0)+1; membership test with `in` before access to avoid KeyError.
+Strings: vowel counting with `ch in "aeiou"`; reverse by prepending each char; palindrome check word==rev. Strings are immutable.
+Functions: factorial with accumulator; GCD with Euclidean tuple swap a,b=b,a%b.
+Patterns: outer loop rows, inner prints columns; "* " * i prints i stars.
+Exam tips: convert input() immediately, initialise counters/flags, handle empty input, test smallest/typical/edge cases, comment logic clearly.

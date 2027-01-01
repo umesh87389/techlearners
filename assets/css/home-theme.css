@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+/* Fonts are linked in <head> (parallel load) — do not @import here. */
 
 /* ==========================================================================
    TechLearners — Precision Tech Light Theme (v4.0)

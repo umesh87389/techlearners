@@ -1,0 +1,7 @@
+Number System Practice (Class 11 CS)
+Decimal->binary: repeated division by 2, read remainders bottom-up. Binary->decimal: sum bit x power of 2.
+Grouping: 3 bits = 1 octal digit, 4 bits = 1 hex digit; group integers from the right, pad leading zeros. Hex A-F = 10-15.
+Fractions: decimal->binary by repeated multiply-by-2 taking integer parts; binary->decimal with negative powers (0.101 = 0.625). 0.1 has no exact binary form.
+2s complement (8-bit): write positive, flip bits (1s), add 1. -5 = 11111011. Range -128..+127.
+Binary subtraction = add 2s complement, drop final carry.
+Mistakes: remainder order, grouping direction, fixed width for complements, early fraction stop.

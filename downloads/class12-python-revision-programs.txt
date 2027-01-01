@@ -1,0 +1,7 @@
+Python Revision Programs (Class 12 CS)
+Text files: use with open in r/w/a modes; write names with "\n", read with readlines/strip; analyse lines/words/occurrences (lowercase + strip punctuation).
+Pickle binary: dump dict records in "ab", load in loop with "rb" until EOFError.
+Stack (LIFO): list append/pop with underflow guard. Queue (FIFO): append + pop(0) with empty guard.
+Exceptions: try/except (ZeroDivisionError, ValueError), else only on success, finally always.
+SQL connectivity: connect -> cursor -> execute -> fetchall -> commit for writes -> close.
+Practical checklist: correct modes, EOFError handling, type conversion of input, test edge cases.

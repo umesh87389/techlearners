@@ -2754,5 +2754,733 @@
       "Defragmentation"
     ],
     "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "Introduction to AI - Exploring AI",
+    "question": "What is Artificial Intelligence?",
+    "options": [
+      "A computer calculating quickly",
+      "Systems performing tasks needing human-like thinking using learned patterns",
+      "A faster internet connection",
+      "A type of computer hardware"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "Introduction to AI - Exploring AI",
+    "question": "In ML, what does the model learn from?",
+    "options": [
+      "Fixed rules typed by programmer",
+      "Examples (data) with known answers",
+      "Only the final answer",
+      "Random numbers"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "Introduction to AI - Exploring AI",
+    "question": "Which is an example of Narrow AI?",
+    "options": [
+      "A robot that does every human job",
+      "Face unlock on a phone",
+      "Superintelligence",
+      "A computer that dreams"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "Introduction to AI - Exploring AI",
+    "question": "Correct order of scope is:",
+    "options": [
+      "AI smallest, DL largest",
+      "DL → ML → AI",
+      "ML → AI → DL",
+      "AI = ML = DL"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "Introduction to AI - Exploring AI",
+    "question": "Deep Learning is best suited for which data?",
+    "options": [
+      "Only numbers in tables",
+      "Images, voice and text patterns",
+      "Only printed books",
+      "Fixed rule lists"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "Introduction to AI - Exploring AI",
+    "question": "A major limitation of AI is:",
+    "options": [
+      "It needs data to learn",
+      "It works 24x7",
+      "It is fast",
+      "It helps accessibility"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "Introduction to AI - Exploring AI",
+    "question": "Responsible AI use includes:",
+    "options": [
+      "Sharing private photos freely",
+      "Verifying important AI answers",
+      "Blindly trusting every output",
+      "Using AI to bully classmates"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "Introduction to AI - Exploring AI",
+    "question": "Poor quality training data usually leads to:",
+    "options": [
+      "Better models",
+      "Poor or unfair results",
+      "Faster internet",
+      "No effect"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "AI Project Cycle - Basics",
+    "question": "First stage of the AI Project Cycle is:",
+    "options": [
+      "Modelling",
+      "Deployment",
+      "Problem Scoping",
+      "Evaluation"
+    ],
+    "answer": 2
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "AI Project Cycle - Basics",
+    "question": "The 4 Ws in problem scoping are:",
+    "options": [
+      "When, Where, Why, Which",
+      "Who, What, Where, Why",
+      "Who, When, What, Wear",
+      "Why, Who, Witch, Where"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "AI Project Cycle - Basics",
+    "question": "Data Acquisition means:",
+    "options": [
+      "Deleting old data",
+      "Collecting and labelling examples",
+      "Training the model",
+      "Testing results"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "AI Project Cycle - Basics",
+    "question": "Data Exploration is done to:",
+    "options": [
+      "Skip cleaning data",
+      "Check balance, duplicates and wrong labels",
+      "Deploy the app",
+      "Write rules"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "AI Project Cycle - Basics",
+    "question": "Why keep a test set aside?",
+    "options": [
+      "To increase training data",
+      "To honestly test on unseen examples",
+      "To confuse the model",
+      "For decoration"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "AI Project Cycle - Basics",
+    "question": "If umbrellas score low in evaluation, the best next step is:",
+    "options": [
+      "Ignore it",
+      "Collect more umbrella examples and retrain",
+      "Deploy immediately",
+      "Delete test data"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "AI Project Cycle - Basics",
+    "question": "Deployment means:",
+    "options": [
+      "Writing the problem statement",
+      "Putting the model where users can use it",
+      "Labelling data",
+      "Only testing"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "chapter": "AI Project Cycle - Basics",
+    "question": "A deployed AI system should show its prediction as:",
+    "options": [
+      "Final unquestionable decision",
+      "A suggestion humans can verify/correct",
+      "A hidden result",
+      "A fixed rule"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Python Practical Programs",
+    "question": "Output: sum of [56,72,44,81,67] is:",
+    "options": [
+      "310",
+      "320",
+      "300",
+      "330"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Python Practical Programs",
+    "question": "freq.get(w, 0) + 1 does what?",
+    "options": [
+      "Deletes the word",
+      "Increments count, defaulting to 0 if absent",
+      "Sorts words",
+      "Raises error"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Python Practical Programs",
+    "question": "Strings in Python are:",
+    "options": [
+      "Mutable",
+      "Immutable",
+      "Only numeric",
+      "Unordered"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Python Practical Programs",
+    "question": "To check membership in dict without error:",
+    "options": [
+      "Use dict.key directly",
+      "Test `key in dict` first",
+      "Use random()",
+      "Restart program"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Python Practical Programs",
+    "question": "Output of factorial(5) by the chapter program:",
+    "options": [
+      "25",
+      "60",
+      "120",
+      "720"
+    ],
+    "answer": 2
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Python Practical Programs",
+    "question": "GCD(48, 18) using Euclidean loop is:",
+    "options": [
+      "6",
+      "12",
+      "18",
+      "3"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Python Practical Programs",
+    "question": "In linear search, the found flag is used to:",
+    "options": [
+      "Print the list",
+      "Stop early and report not found correctly",
+      "Sort the list",
+      "Count vowels"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Python Practical Programs",
+    "question": "range(1, n+1) in factorial runs:",
+    "options": [
+      "n times, values 1..n",
+      "n+1 times",
+      "0 times for n>0",
+      "Infinite"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Python Practical Programs",
+    "question": "Best way to reverse a string by loop:",
+    "options": [
+      "s[0]=ch assignments",
+      "Build new string rev = ch + rev",
+      "Use sort()",
+      "Use append()"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Python Practical Programs",
+    "question": "Input \"42\" for arithmetic should be:",
+    "options": [
+      "Used as string",
+      "Converted with int(input(...))",
+      "Ignored",
+      "Printed only"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Number System - Practice Set",
+    "question": "45 in binary is:",
+    "options": [
+      "101101",
+      "110101",
+      "100111",
+      "111001"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Number System - Practice Set",
+    "question": "110101 in decimal is:",
+    "options": [
+      "51",
+      "53",
+      "61",
+      "43"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Number System - Practice Set",
+    "question": "157 in octal is:",
+    "options": [
+      "235",
+      "253",
+      "175",
+      "374"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Number System - Practice Set",
+    "question": "3F hex in decimal is:",
+    "options": [
+      "63",
+      "47",
+      "59",
+      "71"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Number System - Practice Set",
+    "question": "0.375 in binary is:",
+    "options": [
+      "0.011",
+      "0.101",
+      "0.111",
+      "0.001"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Number System - Practice Set",
+    "question": "-3 in 8-bit 2s complement is:",
+    "options": [
+      "11111101",
+      "10000011",
+      "11111100",
+      "00000011"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Number System - Practice Set",
+    "question": "25 in hex is:",
+    "options": [
+      "19",
+      "16",
+      "1A",
+      "29"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Number System - Practice Set",
+    "question": "Bits per hex digit:",
+    "options": [
+      "3",
+      "4",
+      "8",
+      "16"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Number System - Practice Set",
+    "question": "8-bit 2s complement range is:",
+    "options": [
+      "0 to 255",
+      "-128 to +127",
+      "-127 to +127",
+      "-255 to +255"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 11",
+    "subject": "CS",
+    "chapter": "Number System - Practice Set",
+    "question": "11111111 in hex is:",
+    "options": [
+      "FF",
+      "FE",
+      "EE",
+      "99"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "SQL Practice Set",
+    "question": "Which clause filters groups after aggregation?",
+    "options": [
+      "WHERE",
+      "HAVING",
+      "ORDER BY",
+      "LIMIT"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "SQL Practice Set",
+    "question": "String literal in SQL uses:",
+    "options": [
+      "Double quotes",
+      "Single quotes",
+      "Backticks only",
+      "No quotes"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "SQL Practice Set",
+    "question": "Command removing a table structure permanently:",
+    "options": [
+      "DELETE",
+      "TRUNCATE",
+      "DROP TABLE",
+      "REMOVE"
+    ],
+    "answer": 2
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "SQL Practice Set",
+    "question": "LIKE 'A%' matches:",
+    "options": [
+      "Only A",
+      "Values starting with A",
+      "Values ending with A",
+      "Any single char"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "SQL Practice Set",
+    "question": "Average marks per class uses:",
+    "options": [
+      "GROUP BY Class with AVG()",
+      "WHERE AVG()",
+      "ORDER BY AVG()",
+      "LIMIT AVG()"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "SQL Practice Set",
+    "question": "Students scoring above average: inner query computes:",
+    "options": [
+      "MAX(Marks)",
+      "AVG(Marks)",
+      "COUNT(*)",
+      "SUM(Marks)"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "SQL Practice Set",
+    "question": "JOIN ... ON Students.Sid = Books.Sid links rows by:",
+    "options": [
+      "Name",
+      "Sid equality (matching keys)",
+      "Marks",
+      "Title"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "SQL Practice Set",
+    "question": "UPDATE without WHERE will:",
+    "options": [
+      "Fail always",
+      "Update every row",
+      "Update first row only",
+      "Delete table"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "SQL Practice Set",
+    "question": "DISTINCT Class returns:",
+    "options": [
+      "Duplicate classes",
+      "Unique class values",
+      "Only top class",
+      "Sorted marks"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "SQL Practice Set",
+    "question": "Second highest marks (skip top row) uses:",
+    "options": [
+      "OFFSET 1 with ORDER BY Marks DESC",
+      "WHERE Marks=2",
+      "GROUP BY Marks",
+      "HAVING Marks"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "Python Revision Programs",
+    "question": "with open(...) mainly ensures:",
+    "options": [
+      "Faster reading",
+      "File auto-close",
+      "Binary conversion",
+      "Sorting"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "Python Revision Programs",
+    "question": "Mode \"a\" on a text file:",
+    "options": [
+      "Erases then writes",
+      "Appends without erasing",
+      "Reads only",
+      "Creates binary"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "Python Revision Programs",
+    "question": "Reading pickle records loop ends via:",
+    "options": [
+      "ValueError",
+      "EOFError",
+      "SyntaxError",
+      "Timeout"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "Python Revision Programs",
+    "question": "Stack follows:",
+    "options": [
+      "FIFO",
+      "LIFO",
+      "Random order",
+      "Sorted order"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "Python Revision Programs",
+    "question": "Queue dequeue from list uses:",
+    "options": [
+      "pop()",
+      "pop(0)",
+      "append",
+      "remove() all"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "Python Revision Programs",
+    "question": "finally block:",
+    "options": [
+      "Runs only on error",
+      "Always runs",
+      "Never runs",
+      "Runs only on success"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "Python Revision Programs",
+    "question": "else in try/except runs when:",
+    "options": [
+      "Exception occurs",
+      "No exception occurs",
+      "Always",
+      "Never"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "Python Revision Programs",
+    "question": "SQL connectivity order is:",
+    "options": [
+      "close → connect → execute",
+      "connect → cursor → execute → fetch → close",
+      "fetch → connect → cursor",
+      "execute only"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "Python Revision Programs",
+    "question": "Binary pickle file should open in mode:",
+    "options": [
+      "\"r\"",
+      "\"rb\"/\"ab\"",
+      "\"w\" text",
+      "\"x\" only"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "chapter": "Python Revision Programs",
+    "question": "Counting word occurrences case-insensitively: compare after:",
+    "options": [
+      "Upper() only on file name",
+      "lower() on words and target",
+      "Sorting words",
+      "Deleting punctuation file"
+    ],
+    "answer": 1
   }
 ]

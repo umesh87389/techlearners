@@ -1,0 +1,8 @@
+SQL Practice Set (Class 12 CS)
+Schema: Students(Sid PK, Name, Class, Marks); Books(Bid PK, Title, Sid).
+DDL/DML: INSERT VALUES; UPDATE ... SET Marks=Marks+5 WHERE Class='12-A'; DELETE with WHERE (never omit WHERE accidentally); DROP removes structure, DELETE only rows.
+SELECT: WHERE filters rows; ORDER BY Marks DESC; DISTINCT removes duplicates; LIKE 'A%' prefix match (% any sequence, _ one char).
+Aggregates: MAX/MIN/AVG/COUNT/SUM; GROUP BY per class; HAVING filters groups after aggregation (WHERE = before).
+JOIN: Students JOIN Books ON Sid to pair names with titles; LEFT JOIN keeps unmatched students.
+Subquery: WHERE Marks > (SELECT AVG(Marks)...) runs inner query first.
+Text literals use single quotes.

@@ -1,3 +1,16 @@
+// Skeuomorphism CSS is lazy-loaded only when that theme is active (mobile/perf:
+// ~23KB that never applies under light/dark). Resolved relative to main.js itself.
+function ensureSkeuoCss() {
+  if (document.getElementById('skeuoThemeCss')) return;
+  const link = document.createElement('link');
+  link.id = 'skeuoThemeCss';
+  link.rel = 'stylesheet';
+  const scriptEl = document.querySelector('script[src*="assets/js/main.js"]') || document.currentScript;
+  const base = scriptEl && scriptEl.src ? scriptEl.src : location.href;
+  link.href = new URL('../css/skeuomorphism.css?v=skeuo-1', base).href;
+  document.head.appendChild(link);
+}
+
 (function initTheme() {
   const VALID_THEMES = ['light', 'dark', 'skeuo'];
   let savedTheme = null;
@@ -19,6 +32,7 @@
   const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
   const activeTheme = savedTheme || (systemDark ? 'dark' : 'light');
   document.documentElement.setAttribute('data-theme', activeTheme);
+  if (activeTheme === 'skeuo') ensureSkeuoCss();
 })();
 
 // Public theme API: TechLearnersTheme.set('skeuo'|'dark'|'light'), .cycle(), .get()
@@ -27,6 +41,7 @@ window.TechLearnersTheme = {
   get() { return document.documentElement.getAttribute('data-theme') || 'light'; },
   set(theme) {
     if (!this.valid.includes(theme)) return;
+    if (theme === 'skeuo') ensureSkeuoCss();
     document.documentElement.setAttribute('data-theme', theme);
     try { localStorage.setItem('tl_theme', theme); } catch (e) {}
     document.dispatchEvent(new CustomEvent('tl:themechange', { detail: { theme } }));

@@ -1,0 +1,8 @@
+AI Project Cycle - Basics (Class 9 AI)
+Stages: 1 Problem Scoping, 2 Data Acquisition, 3 Data Exploration, 4 Modelling, 5 Evaluation, 6 Deployment.
+Problem scoping uses 4 Ws (Who, What, Where, Why) and ends with a clear problem statement naming user, task and success measure.
+Data acquisition: collect and correctly label examples (text/image/audio/tabular); balanced clean data beats lots of poor data; respect permission/privacy.
+Data exploration: count per category, remove duplicates/errors, fix labels, keep a held-aside test set.
+Modelling: rule-based vs learning-based; for images use learning-based tools/APIs at school level.
+Evaluation: test on unseen data, count correct per category, loop back to data when weak spots appear.
+Deployment: put model where users are, show prediction as suggestion, collect corrections as new data, monitor over time.

@@ -166,5 +166,53 @@
     "description": "Comprehensive guidelines on compiling the CBSE Class 10 IT (402) practical file, lab activities across all 4 units, screenshot documentation, learning reflections, and viva voce preparation.",
     "content": "CBSE Class 10 IT (Subject Code 402) - Digital Skills Portfolio & Practical Guide\n\n1. Practical Exam Marks Distribution (50 Marks Total):\n- Hands-on Practical Examination: 20 Marks\n- Practical File / Student Portfolio: 10 Marks\n- Viva Voce: 10 Marks\n- Project Work / Field Visit: 10 Marks\n\n2. Practical File Structure:\n- Cover Page: School details, Student Name, Roll No, Class 10 IT (402).\n- Certificate of Authenticity signed by teacher and principal.\n- Student Acknowledgment.\n- Index: S.No., Date, Experiment Aim, Page No, Signature.\n- Minimum 15-20 Lab Exercises with Aim, Steps, and Output Screenshots.\n\n3. Core Lab Activities by Unit:\n- Unit 1 (Writer): Custom styles, Image cropping/wrapping, Drawing objects grouping, Custom templates (.ott), Table of Contents, Mail Merge letters.\n- Unit 2 (Calc): Data Consolidation across sheets, Subtotals with grouping, Scenarios (What-If), Goal Seek reverse calculation, Linking sheets (=Sheet.Cell), Macro recording.\n- Unit 3 (Base): Table creation in Design View, Setting Primary Key, Table relationships with Referential Integrity, SQL Queries (SELECT, UPDATE, DELETE), Form Wizard, Report Wizard.\n- Unit 4 (Web Security): Accessibility configuration (StickyKeys, FilterKeys), Offline blog drafting, Safe transaction audit, Workplace ergonomics evaluation.\n\n4. Screenshot Best Practices:\n- Capture only the relevant dialog box or worksheet grid using Win + Shift + S.\n- Maintain sharp 100% resolution without stretching.\n- Add clear figure captions (e.g., Fig 1.1: Consolidate Dialog Box).\n- Include a 3-sentence learning reflection summarizing what was learned and how errors were resolved.",
     "file": "downloads/class10-ict-skills.txt"
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "title": "Introduction to AI - Exploring AI Notes",
+    "description": "What AI is, how machines learn from data, types of AI, AI vs ML vs DL, applications and responsible AI use.",
+    "file": "downloads/class9-ai-exploring-ai.txt",
+    "content": "Introduction to AI - Exploring AI (Class 9 AI)\nMeaning: AI systems perform tasks needing human-like thinking (speech, images, patterns) using a model learned from data: Input -> Model -> Output.\nHow machines learn: collect labelled examples, train model to find patterns, test on unseen examples, then use it. Data quality decides result quality.\nTypes: Narrow AI (one task, exists today), General AI (human-like learning, research goal), Super AI (hypothetical).\nAI vs ML vs DL: DL is part of ML; ML is part of AI. ML learns from data instead of fixed rules; DL uses neural networks for images/voice/text.\nApplications: voice assistants, maps/traffic, spam filters, recommendations, health scan helpers, crop-disease apps, adaptive learning.\nLimits: needs lots of clean labelled data, copies bias, can be confidently wrong.\nResponsible AI: privacy, fairness, transparency, human control; always verify important AI answers."
+  },
+  {
+    "class": "Class 9",
+    "subject": "AI",
+    "title": "AI Project Cycle - Basics Complete Notes",
+    "description": "Problem scoping (4 Ws), data acquisition, exploration, modelling, evaluation and deployment with a running example.",
+    "file": "downloads/class9-ai-project-cycle.txt",
+    "content": "AI Project Cycle - Basics (Class 9 AI)\nStages: 1 Problem Scoping, 2 Data Acquisition, 3 Data Exploration, 4 Modelling, 5 Evaluation, 6 Deployment.\nProblem scoping uses 4 Ws (Who, What, Where, Why) and ends with a clear problem statement naming user, task and success measure.\nData acquisition: collect and correctly label examples (text/image/audio/tabular); balanced clean data beats lots of poor data; respect permission/privacy.\nData exploration: count per category, remove duplicates/errors, fix labels, keep a held-aside test set.\nModelling: rule-based vs learning-based; for images use learning-based tools/APIs at school level.\nEvaluation: test on unseen data, count correct per category, loop back to data when weak spots appear.\nDeployment: put model where users are, show prediction as suggestion, collect corrections as new data, monitor over time."
+  },
+  {
+    "class": "Class 11",
+    "subject": "Python 083",
+    "title": "Python Practical Programs Class 11",
+    "description": "List, dictionary, string and function programs with outputs and practical exam tips.",
+    "file": "downloads/class11-python-practical-programs.txt",
+    "content": "Python Practical Programs (Class 11 CS 083)\nLists: sum/average with running total; even/odd counters; linear search with found flag + break; max/min by initialising from first element; in-place reverse by swapping ends.\nDictionary: word frequency with freq.get(w,0)+1; membership test with `in` before access to avoid KeyError.\nStrings: vowel counting with `ch in \"aeiou\"`; reverse by prepending each char; palindrome check word==rev. Strings are immutable.\nFunctions: factorial with accumulator; GCD with Euclidean tuple swap a,b=b,a%b.\nPatterns: outer loop rows, inner prints columns; \"* \" * i prints i stars.\nExam tips: convert input() immediately, initialise counters/flags, handle empty input, test smallest/typical/edge cases, comment logic clearly."
+  },
+  {
+    "class": "Class 11",
+    "subject": "Python 083",
+    "title": "Number System Practice Set Class 11",
+    "description": "Binary/octal/hex conversions, fractions, 2s complement and binary arithmetic with worked answers.",
+    "file": "downloads/class11-number-system-practice.txt",
+    "content": "Number System Practice (Class 11 CS)\nDecimal->binary: repeated division by 2, read remainders bottom-up. Binary->decimal: sum bit x power of 2.\nGrouping: 3 bits = 1 octal digit, 4 bits = 1 hex digit; group integers from the right, pad leading zeros. Hex A-F = 10-15.\nFractions: decimal->binary by repeated multiply-by-2 taking integer parts; binary->decimal with negative powers (0.101 = 0.625). 0.1 has no exact binary form.\n2s complement (8-bit): write positive, flip bits (1s), add 1. -5 = 11111011. Range -128..+127.\nBinary subtraction = add 2s complement, drop final carry.\nMistakes: remainder order, grouping direction, fixed width for complements, early fraction stop."
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "title": "SQL Practice Set Class 12",
+    "description": "DDL, DML, SELECT, GROUP BY/HAVING, JOINs and subqueries on a school database with answers.",
+    "file": "downloads/class12-sql-practice-set.txt",
+    "content": "SQL Practice Set (Class 12 CS)\nSchema: Students(Sid PK, Name, Class, Marks); Books(Bid PK, Title, Sid).\nDDL/DML: INSERT VALUES; UPDATE ... SET Marks=Marks+5 WHERE Class='12-A'; DELETE with WHERE (never omit WHERE accidentally); DROP removes structure, DELETE only rows.\nSELECT: WHERE filters rows; ORDER BY Marks DESC; DISTINCT removes duplicates; LIKE 'A%' prefix match (% any sequence, _ one char).\nAggregates: MAX/MIN/AVG/COUNT/SUM; GROUP BY per class; HAVING filters groups after aggregation (WHERE = before).\nJOIN: Students JOIN Books ON Sid to pair names with titles; LEFT JOIN keeps unmatched students.\nSubquery: WHERE Marks > (SELECT AVG(Marks)...) runs inner query first.\nText literals use single quotes."
+  },
+  {
+    "class": "Class 12",
+    "subject": "Python 083",
+    "title": "Python Revision Programs Class 12",
+    "description": "File handling, pickle records, stack/queue programs, exception handling and SQL connectivity pattern.",
+    "file": "downloads/class12-python-revision-programs.txt",
+    "content": "Python Revision Programs (Class 12 CS)\nText files: use with open in r/w/a modes; write names with \"\\n\", read with readlines/strip; analyse lines/words/occurrences (lowercase + strip punctuation).\nPickle binary: dump dict records in \"ab\", load in loop with \"rb\" until EOFError.\nStack (LIFO): list append/pop with underflow guard. Queue (FIFO): append + pop(0) with empty guard.\nExceptions: try/except (ZeroDivisionError, ValueError), else only on success, finally always.\nSQL connectivity: connect -> cursor -> execute -> fetchall -> commit for writes -> close.\nPractical checklist: correct modes, EOFError handling, type conversion of input, test edge cases."
   }
 ]

@@ -1,0 +1,8 @@
+Introduction to AI - Exploring AI (Class 9 AI)
+Meaning: AI systems perform tasks needing human-like thinking (speech, images, patterns) using a model learned from data: Input -> Model -> Output.
+How machines learn: collect labelled examples, train model to find patterns, test on unseen examples, then use it. Data quality decides result quality.
+Types: Narrow AI (one task, exists today), General AI (human-like learning, research goal), Super AI (hypothetical).
+AI vs ML vs DL: DL is part of ML; ML is part of AI. ML learns from data instead of fixed rules; DL uses neural networks for images/voice/text.
+Applications: voice assistants, maps/traffic, spam filters, recommendations, health scan helpers, crop-disease apps, adaptive learning.
+Limits: needs lots of clean labelled data, copies bias, can be confidently wrong.
+Responsible AI: privacy, fairness, transparency, human control; always verify important AI answers.
