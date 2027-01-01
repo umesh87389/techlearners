@@ -1,0 +1,7 @@
+Model Evaluation (Class 10 AI)
+Test only on unseen data (e.g. 80/20 split, never train on test).
+Accuracy = correct / total. Useful first number, but hides which mistakes happen.
+Confusion matrix (spam example, 100 mails): TP 35 caught spam, TN 50 good passed, FP 10 good mail flagged, FN 5 spam missed. Accuracy 85%.
+False positive = predicted yes, actually no. False negative = predicted no, actually yes. Which costs more depends on the job (spam: FP worse; disease screening: FN worse).
+Accuracy misleads with imbalance: always-cat model can score 95% if 95% are cats. Check per-class results.
+Improvement loop: collect weak-class data, fix labels, retrain, retest on same test set.

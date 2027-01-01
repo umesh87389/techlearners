@@ -214,5 +214,45 @@
     "description": "File handling, pickle records, stack/queue programs, exception handling and SQL connectivity pattern.",
     "file": "downloads/class12-python-revision-programs.txt",
     "content": "Python Revision Programs (Class 12 CS)\nText files: use with open in r/w/a modes; write names with \"\\n\", read with readlines/strip; analyse lines/words/occurrences (lowercase + strip punctuation).\nPickle binary: dump dict records in \"ab\", load in loop with \"rb\" until EOFError.\nStack (LIFO): list append/pop with underflow guard. Queue (FIFO): append + pop(0) with empty guard.\nExceptions: try/except (ZeroDivisionError, ValueError), else only on success, finally always.\nSQL connectivity: connect -> cursor -> execute -> fetchall -> commit for writes -> close.\nPractical checklist: correct modes, EOFError handling, type conversion of input, test edge cases."
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "title": "Data Visualisation for AI Projects Complete Notes",
+    "description": "Visualisation turns raw data into patterns the eye can judge quickly — counts per class, trends over time, and gaps that need fixing before modelling.",
+    "file": "downloads/class10-ai-data-visualisation.txt",
+    "content": "Data Visualisation for AI Projects (Class 10 AI)\nWhy: counts per class, trends, outliers, group differences - chart first, model second.\nChart choice: bar = categories, line = over time, pie = parts of whole (few slices), histogram = number distribution, scatter = two-number relationship.\nReading: title, axes+units, labels/legend, scale (starts at 0?), sample size.\nHonest charts: bar axes from 0, axis titles with units, finding-based title, distinguishable colours, show all categories incl. Other.\nTools: spreadsheet Insert Chart for quick tallies; matplotlib bar() in Python for project documentation.\nInterpretation: imbalance -> collect more of rare class; outliers -> verify; strong scatter -> candidate feature."
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "title": "Model Evaluation - Accuracy and Errors Complete Notes",
+    "description": "Evaluation answers one question honestly: how well does the model work on data it has never seen? This chapter explains accuracy, the confusion matrix",
+    "file": "downloads/class10-ai-model-evaluation.txt",
+    "content": "Model Evaluation (Class 10 AI)\nTest only on unseen data (e.g. 80/20 split, never train on test).\nAccuracy = correct / total. Useful first number, but hides which mistakes happen.\nConfusion matrix (spam example, 100 mails): TP 35 caught spam, TN 50 good passed, FP 10 good mail flagged, FN 5 spam missed. Accuracy 85%.\nFalse positive = predicted yes, actually no. False negative = predicted no, actually yes. Which costs more depends on the job (spam: FP worse; disease screening: FN worse).\nAccuracy misleads with imbalance: always-cat model can score 95% if 95% are cats. Check per-class results.\nImprovement loop: collect weak-class data, fix labels, retrain, retest on same test set."
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "title": "Neural Networks - Basics Complete Notes",
+    "description": "Neural networks are the engine inside most modern AI (images, voice, recommendations). This chapter builds the idea gently — one artificial neuron, th",
+    "file": "downloads/class10-ai-neural-networks.txt",
+    "content": "Neural Networks - Basics (Class 10 AI)\nNeuron: weighted sum of inputs compared with a threshold; output 1/0. Learning adjusts weights.\nLayers: Input (raw data/pixels) -> Hidden (edges->shapes->faces) -> Output (answer). Deep = many hidden layers.\nTraining: predict, compare with label, nudge weights to reduce error, repeat over dataset for many epochs.\nExample: spam words get weights (free/win/money high, meeting low) learned from labelled mail.\nLimits: data-hungry, compute-heavy, black-box explanations hard, bias from data, overfitting checked on unseen test set."
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "title": "Spreadsheet Functions Practice Notes",
+    "description": "Functions turn a spreadsheet from a table into a calculator. This practice chapter works through IF grades, COUNTIF/SUMIF tallies, VLOOKUP lookups, an",
+    "file": "downloads/class10-it-spreadsheet-functions.txt",
+    "content": "Spreadsheet Functions Practice (Class 10 IT)\nSheet: Roll | Name | Class | Marks (rows: Asha 88, Ravi 74, Meena 91, Kabir 45, Zoya 67).\nIF: =IF(D2>=50,\"Pass\",\"Fail\"); nested IF for grades A/B/C/F tested top-down.\nCOUNTIF(D2:D6,\">=50\")=4; COUNTIFS for two criteria; SUMIF/AVERAGEIF pattern SUMIF(range,criteria,sums).\nVLOOKUP(3,A2:D6,2,FALSE) -> Meena; FALSE exact match; col 4 -> Marks 91; #N/A = not found.\nLogical/text: AND/OR inside IF; UPPER/LEFT/RIGHT/LEN/CONCAT on names.\nAbsolute $C$1 locks cell when filling; errors #VALUE! (text as number), #DIV/0! (guard division)."
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "title": "Employability Skills - Part A Revision Notes",
+    "description": "Part A (Employability Skills) is common to Class 10 IT and AI: five units that together carry heavy weightage. This single rapid-revision page condens",
+    "file": "downloads/class10-it-employability-revision.txt",
+    "content": "Employability Skills Part-A Revision (Class 10 IT)\nU1 Communication-II: cycle sender->message->channel->receiver->feedback; barriers (noise, assumptions); active listening; non-verbal cues.\nU2 Self-Management-II: self-regulation; SMART goals; prioritise urgent vs important; stress care (sleep, exercise, breaks, small steps).\nU3 ICT-II: file organisation + backup; search/evaluate sources; email etiquette; passwords/2FA, phishing signs, never share OTP; cloud basics.\nU4 Entrepreneurial-II: entrepreneur creates venture/jobs; qualities creativity/persistence/risk; idea->customer->cost->test small.\nU5 Green-II: sustainability; Refuse>Reduce>Reuse>Recycle>Rot; wet/dry segregation; green jobs.\nRevision: 1 unit/day x5, day6 mixed MCQs, day7 weak spots only. Full AI-track chapters linked from this page."
   }
 ]

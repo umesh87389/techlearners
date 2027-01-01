@@ -1,0 +1,7 @@
+Employability Skills Part-A Revision (Class 10 IT)
+U1 Communication-II: cycle sender->message->channel->receiver->feedback; barriers (noise, assumptions); active listening; non-verbal cues.
+U2 Self-Management-II: self-regulation; SMART goals; prioritise urgent vs important; stress care (sleep, exercise, breaks, small steps).
+U3 ICT-II: file organisation + backup; search/evaluate sources; email etiquette; passwords/2FA, phishing signs, never share OTP; cloud basics.
+U4 Entrepreneurial-II: entrepreneur creates venture/jobs; qualities creativity/persistence/risk; idea->customer->cost->test small.
+U5 Green-II: sustainability; Refuse>Reduce>Reuse>Recycle>Rot; wet/dry segregation; green jobs.
+Revision: 1 unit/day x5, day6 mixed MCQs, day7 weak spots only. Full AI-track chapters linked from this page.

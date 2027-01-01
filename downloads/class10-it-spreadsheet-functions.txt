@@ -1,0 +1,7 @@
+Spreadsheet Functions Practice (Class 10 IT)
+Sheet: Roll | Name | Class | Marks (rows: Asha 88, Ravi 74, Meena 91, Kabir 45, Zoya 67).
+IF: =IF(D2>=50,"Pass","Fail"); nested IF for grades A/B/C/F tested top-down.
+COUNTIF(D2:D6,">=50")=4; COUNTIFS for two criteria; SUMIF/AVERAGEIF pattern SUMIF(range,criteria,sums).
+VLOOKUP(3,A2:D6,2,FALSE) -> Meena; FALSE exact match; col 4 -> Marks 91; #N/A = not found.
+Logical/text: AND/OR inside IF; UPPER/LEFT/RIGHT/LEN/CONCAT on names.
+Absolute $C$1 locks cell when filling; errors #VALUE! (text as number), #DIV/0! (guard division).

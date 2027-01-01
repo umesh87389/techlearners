@@ -51,9 +51,9 @@
     const cacheKey = `${dataRoot || 'data'}:${type}`;
     if (defaultCache.has(cacheKey)) return defaultCache.get(cacheKey);
     const versions = {
-      chapters: 'detailed-chapters-2',
-      quizQuestions: 'practice-questions-3',
-      notes: 'class9-it-content-4'
+      chapters: 'detailed-chapters-3',
+      quizQuestions: 'practice-questions-4',
+      notes: 'class9-it-content-5'
     };
     const version = versions[type] ? `?v=${versions[type]}` : '';
     const promise = fetch(`${dataRoot || 'data'}/${type}.json${version}`).then(response => {

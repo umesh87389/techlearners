@@ -3482,5 +3482,655 @@
       "Deleting punctuation file"
     ],
     "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Data Visualisation for AI Projects",
+    "question": "Best chart to compare photo counts across categories?",
+    "options": [
+      "Line chart",
+      "Bar chart",
+      "Pie chart only",
+      "Scatter plot"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Data Visualisation for AI Projects",
+    "question": "A bar chart axis should normally start at:",
+    "options": [
+      "1",
+      "10",
+      "0",
+      "100"
+    ],
+    "answer": 2
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Data Visualisation for AI Projects",
+    "question": "A chart of only 3 observations is weak mainly because:",
+    "options": [
+      "Colours are dull",
+      "Sample size too small to generalise",
+      "Bars too wide",
+      "Title too long"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Data Visualisation for AI Projects",
+    "question": "Line charts suit best:",
+    "options": [
+      "Unordered categories",
+      "Change over time",
+      "Parts of one whole",
+      "Single values"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Data Visualisation for AI Projects",
+    "question": "In exploration, a category with very few examples warns of:",
+    "options": [
+      "Better model",
+      "Class imbalance",
+      "Faster training",
+      "No action needed"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Data Visualisation for AI Projects",
+    "question": "Histogram is used to show:",
+    "options": [
+      "Names",
+      "Distribution of numeric values",
+      " only leaders",
+      "Geography"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Data Visualisation for AI Projects",
+    "question": "Scatter plot shows:",
+    "options": [
+      "Categories",
+      "Relationship between two numeric variables",
+      "Parts of a pie",
+      "Home addresses"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Data Visualisation for AI Projects",
+    "question": "Honest axis labelling includes:",
+    "options": [
+      "Only the title",
+      "Axis names with units",
+      "No units",
+      "Hidden scales"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Data Visualisation for AI Projects",
+    "question": "Truncated bar axis mainly:",
+    "options": [
+      "Helps honesty",
+      "Exaggerates differences",
+      "Saves ink",
+      "Improves colour"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Data Visualisation for AI Projects",
+    "question": "First step in AI data exploration is often:",
+    "options": [
+      "Deploy",
+      "Visualise and inspect the data",
+      "Delete data",
+      "Final evaluation"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Model Evaluation - Accuracy and Errors",
+    "question": "Accuracy formula is:",
+    "options": [
+      "Wrong / total",
+      "Correct predictions / total predictions",
+      "Correct / wrong",
+      "Total / correct"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Model Evaluation - Accuracy and Errors",
+    "question": "Test set must be:",
+    "options": [
+      "Used for training",
+      "Held aside unseen",
+      "Smallest part always deleted",
+      "Same as train"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Model Evaluation - Accuracy and Errors",
+    "question": "A good email flagged as spam is a:",
+    "options": [
+      "False negative",
+      "False positive",
+      "True negative",
+      "Accuracy error"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Model Evaluation - Accuracy and Errors",
+    "question": "Spam missed by a filter is a:",
+    "options": [
+      "False positive",
+      "False negative",
+      "True positive",
+      "Confusion"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Model Evaluation - Accuracy and Errors",
+    "question": "For disease screening, worse error is usually:",
+    "options": [
+      "False positive",
+      "False negative",
+      "True negative",
+      "None"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Model Evaluation - Accuracy and Errors",
+    "question": "Always-cat model with 95 cats/100 photos scores:",
+    "options": [
+      "5%",
+      "50%",
+      "95% accuracy yet learns nothing",
+      "100%"
+    ],
+    "answer": 2
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Model Evaluation - Accuracy and Errors",
+    "question": "Confusion matrix boxes count:",
+    "options": [
+      "Only correct",
+      "TP, TN, FP, FN",
+      "Training size",
+      "Epochs"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Model Evaluation - Accuracy and Errors",
+    "question": "Rich detail in evaluation is:",
+    "options": [
+      "Overall % only",
+      "Per-class results and error types",
+      "Colours used",
+      "Model name"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Model Evaluation - Accuracy and Errors",
+    "question": "After poor evaluation, usual loop is:",
+    "options": [
+      "Deploy anyway",
+      "Collect/clean more data and retrain",
+      "Hide test set",
+      "Stop cycle"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Model Evaluation - Accuracy and Errors",
+    "question": "85 correct of 100 gives accuracy:",
+    "options": [
+      "0.85",
+      "85",
+      "8.5%",
+      "0.15"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Neural Networks - Basics",
+    "question": "An artificial neuron does NOT primarily:",
+    "options": [
+      "Weight inputs",
+      "Sum inputs",
+      "Compare with threshold",
+      "Memorise answers word-for-word"
+    ],
+    "answer": 3
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Neural Networks - Basics",
+    "question": "Weights in a neuron represent:",
+    "options": [
+      "Importance of each input",
+      "File size",
+      "Number of layers",
+      "Learning rate only"
+    ],
+    "answer": 0
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Neural Networks - Basics",
+    "question": "First layer of a network is the:",
+    "options": [
+      "Output layer",
+      "Hidden layer",
+      "Input layer",
+      "Threshold layer"
+    ],
+    "answer": 2
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Neural Networks - Basics",
+    "question": "\"Deep\" in deep learning means:",
+    "options": [
+      "Big fonts",
+      "Many hidden layers",
+      "Dark images",
+      "Long cables"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Neural Networks - Basics",
+    "question": "Training adjusts:",
+    "options": [
+      "Thresholds only once",
+      "Weights little by little to reduce error",
+      "Input data randomly",
+      "Test answers"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Neural Networks - Basics",
+    "question": "One epoch roughly means:",
+    "options": [
+      "One test photo",
+      "One pass over training data",
+      "One neuron",
+      "One layer deleted"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Neural Networks - Basics",
+    "question": "Output layer for cat/dog image gives:",
+    "options": [
+      "Raw pixels",
+      "Class scores like cat 0.9 dog 0.1",
+      "File name",
+      "Threshold"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Neural Networks - Basics",
+    "question": "A key limit of neural networks is:",
+    "options": [
+      "Too explainable",
+      "Needs lots of data / black-box difficulty",
+      "Works only on text",
+      "Has no weights"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Neural Networks - Basics",
+    "question": "Overfitting means the model:",
+    "options": [
+      "Ignores training data",
+      "Memorises train, fails on new data",
+      "Has no layers",
+      "Is always accurate"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "AI",
+    "chapter": "Neural Networks - Basics",
+    "question": "Hidden layers in image networks learn progressively:",
+    "options": [
+      "Answers → pixels",
+      "Edges → shapes → objects",
+      "Colours → sounds",
+      "Nothing"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Spreadsheet Functions Practice",
+    "question": "=IF(D2>=50,\"Pass\",\"Fail\") for Marks 45 gives:",
+    "options": [
+      "Pass",
+      "Fail",
+      "50",
+      "Error"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Spreadsheet Functions Practice",
+    "question": "=COUNTIF(D2:D6,\">=50\") on the practice sheet returns:",
+    "options": [
+      "5",
+      "4",
+      "1",
+      "0"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Spreadsheet Functions Practice",
+    "question": "VLOOKUP(3,A2:D6,2,FALSE) returns:",
+    "options": [
+      "3",
+      "Meena",
+      "91",
+      "Roll"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Spreadsheet Functions Practice",
+    "question": "FALSE in VLOOKUP means:",
+    "options": [
+      "Approx match",
+      "Exact match",
+      "No match ever",
+      "Sort descending"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Spreadsheet Functions Practice",
+    "question": "#N/A in VLOOKUP indicates:",
+    "options": [
+      "No internet",
+      "Lookup value not found",
+      "Division by zero",
+      "Closed file"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Spreadsheet Functions Practice",
+    "question": "SUMIF(C2:C6,\"10-A\",D2:D6) computes:",
+    "options": [
+      "Count of A",
+      "Total marks of 10-A",
+      "Average of A",
+      "Roll sum"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Spreadsheet Functions Practice",
+    "question": "$C$1 is used to:",
+    "options": [
+      "Delete row 1",
+      "Lock the cell reference when filling",
+      "Format currency",
+      "Hide column"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Spreadsheet Functions Practice",
+    "question": "=UPPER(B2) on Asha gives:",
+    "options": [
+      "asha",
+      "ASHA",
+      "ERROR",
+      "4"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Spreadsheet Functions Practice",
+    "question": "Nested IF grades should test:",
+    "options": [
+      "Lowest grade first",
+      "Highest grade first",
+      "Random order",
+      "Equal always"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Spreadsheet Functions Practice",
+    "question": "#DIV/0! occurs when:",
+    "options": [
+      "Text in number cell",
+      "Division by zero",
+      "Value not found",
+      "Too many rows"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Employability Skills - Part A Revision",
+    "question": "Communication cycle correct order ends with:",
+    "options": [
+      "Sender",
+      "Message",
+      "Feedback",
+      "Channel"
+    ],
+    "answer": 2
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Employability Skills - Part A Revision",
+    "question": "SMART goal must be:",
+    "options": [
+      "Secret, maybe, always, rapid, tough",
+      "Specific, Measurable, Achievable, Realistic, Time-bound",
+      "Simple, medium, average, regular, temporary",
+      "Slow, manual, abstract, rigid, timeless"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Employability Skills - Part A Revision",
+    "question": "A phishing sign is:",
+    "options": [
+      "Teacher email with school domain",
+      "\"Account closes today, click now!\" urgent link",
+      "Your own reminder",
+      "Class timetable"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Employability Skills - Part A Revision",
+    "question": "Waste hierarchy best-first starts with:",
+    "options": [
+      "Recycle",
+      "Burn",
+      "Refuse and Reduce",
+      "Dump"
+    ],
+    "answer": 2
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Employability Skills - Part A Revision",
+    "question": "An entrepreneur primarily:",
+    "options": [
+      "Only follows orders",
+      "Creates a venture solving a problem",
+      "Avoids all risk",
+      "Works only for salary"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Employability Skills - Part A Revision",
+    "question": "Active listening excludes:",
+    "options": [
+      "Eye contact",
+      "Interrupting",
+      "Paraphrasing",
+      "Questions"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Employability Skills - Part A Revision",
+    "question": "Strong digital safety habit:",
+    "options": [
+      "Share OTP with friends",
+      "Unique passwords + 2FA",
+      "Write password on notes",
+      "Public Wi-Fi banking"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Employability Skills - Part A Revision",
+    "question": "Sustainability means:",
+    "options": [
+      "Using max resources today",
+      "Meeting today needs without harming future generations",
+      "No development",
+      "Only cities"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Employability Skills - Part A Revision",
+    "question": "Time management prioritises by:",
+    "options": [
+      "Only urgent feeling",
+      "Urgent vs important",
+      "Last task first",
+      "Random order"
+    ],
+    "answer": 1
+  },
+  {
+    "class": "Class 10",
+    "subject": "IT",
+    "chapter": "Employability Skills - Part A Revision",
+    "question": "Green jobs include work in:",
+    "options": [
+      "Only mining",
+      "Renewable energy and waste management",
+      "Plastic dumping",
+      "Deforestation"
+    ],
+    "answer": 1
   }
 ]

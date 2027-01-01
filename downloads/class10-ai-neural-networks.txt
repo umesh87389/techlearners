@@ -1,0 +1,6 @@
+Neural Networks - Basics (Class 10 AI)
+Neuron: weighted sum of inputs compared with a threshold; output 1/0. Learning adjusts weights.
+Layers: Input (raw data/pixels) -> Hidden (edges->shapes->faces) -> Output (answer). Deep = many hidden layers.
+Training: predict, compare with label, nudge weights to reduce error, repeat over dataset for many epochs.
+Example: spam words get weights (free/win/money high, meeting low) learned from labelled mail.
+Limits: data-hungry, compute-heavy, black-box explanations hard, bias from data, overfitting checked on unseen test set.

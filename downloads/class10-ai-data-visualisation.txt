@@ -1,0 +1,7 @@
+Data Visualisation for AI Projects (Class 10 AI)
+Why: counts per class, trends, outliers, group differences - chart first, model second.
+Chart choice: bar = categories, line = over time, pie = parts of whole (few slices), histogram = number distribution, scatter = two-number relationship.
+Reading: title, axes+units, labels/legend, scale (starts at 0?), sample size.
+Honest charts: bar axes from 0, axis titles with units, finding-based title, distinguishable colours, show all categories incl. Other.
+Tools: spreadsheet Insert Chart for quick tallies; matplotlib bar() in Python for project documentation.
+Interpretation: imbalance -> collect more of rare class; outliers -> verify; strong scatter -> candidate feature.
