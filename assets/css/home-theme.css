@@ -1380,6 +1380,10 @@ header.site .btn {
 :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .notice { background: #ffffff !important; }
 :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .advertisement-card { background: #ffffff !important; }
 :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .consent-banner { background: rgba(255, 255, 255, 0.97) !important; box-shadow: 0 18px 42px rgba(14, 45, 80, 0.16) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) pre, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) pre.code-block { background: #eaf2f9 !important; color: #123247 !important; border: 1px solid rgba(14, 28, 46, 0.16) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) code, :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .code-block { color: #0e7490 !important; background: rgba(8, 145, 178, 0.09) !important; border-color: rgba(8, 145, 178, 0.22) !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) pre.code-block code { color: inherit !important; background: none !important; }
+:root:not([data-theme="dark"]):not([data-theme="skeuo"]) .quiz-result.score-excellent { color: #047857 !important; }
 :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .rich-text-toolbar-floating { background: rgba(255, 255, 255, 0.97) !important; }
 :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .mcq-options li { background: #ffffff !important; }
 :root:not([data-theme="dark"]):not([data-theme="skeuo"]) .page .mcq-answer-key { background: #ffffff !important; }
